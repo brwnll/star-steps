@@ -9,7 +9,7 @@
     "assets": "capacitor-assets generate --ios --iconBackgroundColor '#8fd3ff' --splashBackgroundColor '#8fd3ff' --splashBackgroundColorDark '#8fd3ff'"
   },
   "dependencies": {
-    "@capacitor/cli": "^8.6.0",
+    "@capacitor/cli": "^8.7.2",
     "@capacitor/core": "^8.6.0",
     "@capacitor/ios": "^8.6.0"
   }
